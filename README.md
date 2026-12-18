@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v0.13.5 | [`v0.13.5`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/tree/v0.13.5) | [`9d39563`](https://github.com/yokawasa/action-setup-kube-tools/commit/9d39563c24d4a419d1a8289c34d6da5a6171252c) | [`HARDENING.md`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/blob/v0.13.5/HARDENING.md) |
 | v0.14.0 | [`v0.14.0`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/tree/v0.14.0) | [`b16d49b`](https://github.com/yokawasa/action-setup-kube-tools/commit/b16d49b2c459d33cf9d4c300a220ef0bcdbc730a) | [`HARDENING.md`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/blob/v0.14.0/HARDENING.md) |
 | v0.14.1 | [`v0.14.1`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/tree/v0.14.1) | [`f8b2f6c`](https://github.com/yokawasa/action-setup-kube-tools/commit/f8b2f6cdd1eb8575530049beacfe5d04c0ea8944) | [`HARDENING.md`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/blob/v0.14.1/HARDENING.md) |
+| v0.15.0 | [`v0.15.0`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/tree/v0.15.0) | [`8a1da54`](https://github.com/yokawasa/action-setup-kube-tools/commit/8a1da54d6eda9f6d577a9a5b3caea2c166b40738) | [`HARDENING.md`](https://github.com/chainguard-actions/yokawasa-action-setup-kube-tools/blob/v0.15.0/HARDENING.md) |
 
 ## Privacy
 
