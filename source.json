@@ -1,6 +1,16 @@
 {
   "owner": "yokawasa",
   "repo": "action-setup-kube-tools",
-  "version": "",
-  "url": "https://github.com/yokawasa/action-setup-kube-tools"
+  "version": "v0.15.0",
+  "commit_sha": "8a1da54d6eda9f6d577a9a5b3caea2c166b40738",
+  "url": "https://github.com/yokawasa/action-setup-kube-tools",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/yokawasa/action-setup-kube-tools/v0.15.0/sha256-86fb1277106b7f4b3eb51cb672a2039776979e64bb2ca527a43accb50edd82f8.tar.gz",
+    "sha256": "86fb1277106b7f4b3eb51cb672a2039776979e64bb2ca527a43accb50edd82f8",
+    "size_bytes": 52486
+  }
 }
